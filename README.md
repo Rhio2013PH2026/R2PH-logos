@@ -5,7 +5,7 @@ This is the logos for my projects
 
 <img width="4096" height="4096" alt="GridArt_20261016_024532012" src="https://github.com/user-attachments/assets/97a889c2-cff6-4ba3-be2d-b11b86222627" />
 
-Note that my mascot is Lila the TV head girl.
+Note that my mascot is Lila "Sapphire" the TV head girl.
 
 <img width="4096" height="4096" alt="1000143325" src="https://github.com/user-attachments/assets/04c47730-2ad8-4f7f-bcb0-3ced059558c4" />
 
